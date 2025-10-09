@@ -52,3 +52,32 @@ rm Miniconda3-latest-Linux-x86_64.sh
 
 ## Set up environment
 Check instructions on the [documentation webpage](https://pamflow.readthedocs.io/en/latest/tutorial/setup.html)
+
+# Test using tutorial sample data
+
+Get the data. Check that the download link is for the latest version of the [data in Zenodo](https://zenodo.org/records/17208865)
+```bash
+wget "https://zenodo.org/records/17208865/files/pamflow_tutorial_data.zip?download=1"
+```
+
+Unzip content
+```bash
+unzip pamflow_tutorial_data.zip -d <target_dir>
+```
+
+Move  field_deployments_sheet.xlsx to pamflow input directory
+```bash
+mv field_deployments_sheet.xlsx ~/pamflow/input/field_deployments/field_deployments_sheet.xlsx
+```
+
+Set audio_root_directory
+```bash
+cd ~/pamflow
+mkdir -p conf/local && echo "audio_root_directory: ../pamflow_tutorial_data/sample_audios/" > conf/local/parameters.yml
+```
+
+Run pamflow's pipelines
+```bash
+kedro run --pipeline=data_preparation
+```
+
