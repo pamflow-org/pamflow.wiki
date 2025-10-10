@@ -24,7 +24,7 @@ sudo apt install git -y
 git --version
 ```
 
-## Install ffmpeg
+## Install ffmpeg -- To be clarified
 BirdNET requires the librosa python packge, which requires ffmpeg to read audio data.
 Verify it ffmpeg is installed
 ```bash
@@ -35,7 +35,7 @@ If not, install
 ```bash
 sudo apt-get install ffmpeg
 ```
-
+note: no sure why I get errors like: "Error processing the 225th: files Generic audio read error occurred from librosa." when running species detection node.
 
 ## Install miniconda
 Download latest installer
