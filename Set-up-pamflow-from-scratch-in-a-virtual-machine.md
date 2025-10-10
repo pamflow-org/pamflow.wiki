@@ -51,7 +51,7 @@ rm Miniconda3-latest-Linux-x86_64.sh
 ```
 
 ## Set up environment
-Check instructions on the [documentation webpage](https://pamflow.readthedocs.io/en/latest/tutorial/setup.html)
+Check instructions on the [documentation webpage]https://pamflow.readthedocs.io/en/latest/beginner_tutorial/setup.html#
 
 # Test using tutorial sample data
 
@@ -76,8 +76,5 @@ cd ~/pamflow
 mkdir -p conf/local && echo "audio_root_directory: ../pamflow_tutorial_data/sample_audios/" > conf/local/parameters.yml
 ```
 
-Run pamflow's pipelines
-```bash
-kedro run --pipeline=data_preparation
-```
+Run pamflow's pipelines (link to [documentation](https://pamflow.readthedocs.io/en/latest/documentation/index.html))
 
