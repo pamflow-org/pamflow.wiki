@@ -78,9 +78,10 @@ Unzip content
 unzip pamflow_tutorial_data.zip -d <target_dir>
 ```
 
-Move  field_deployments_sheet.xlsx to pamflow input directory
+Copy  `field_deployments_sheet.xlsx` and `target_species.csv` to input directory
 ```bash
-mv field_deployments_sheet.xlsx ~/pamflow/input/field_deployments/field_deployments_sheet.xlsx
+cp field_deployments_sheet.xlsx ~/pamflow/input/field_deployments/field_deployments_sheet.xlsx
+cp target_species.csv ~/pamflow/input/target_species/target_species.csv
 ```
 
 Set audio_root_directory
