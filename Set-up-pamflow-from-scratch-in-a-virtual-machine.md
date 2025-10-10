@@ -51,7 +51,7 @@ rm Miniconda3-latest-Linux-x86_64.sh
 ```
 
 ## Set up environment
-Check instructions on the [documentation webpage]https://pamflow.readthedocs.io/en/latest/beginner_tutorial/setup.html#
+Check instructions on the [documentation webpage](https://pamflow.readthedocs.io/en/latest/beginner_tutorial/setup.html#)
 
 # Test using tutorial sample data
 
