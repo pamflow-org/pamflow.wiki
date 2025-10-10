@@ -24,6 +24,19 @@ sudo apt install git -y
 git --version
 ```
 
+## Install ffmpeg
+BirdNET requires the librosa python packge, which requires ffmpeg to read audio data.
+Verify it ffmpeg is installed
+```bash
+ffmpeh -h
+```
+
+If not, install
+```bash
+sudo apt-get install ffmpeg
+```
+
+
 ## Install miniconda
 Download latest installer
 ```bash
