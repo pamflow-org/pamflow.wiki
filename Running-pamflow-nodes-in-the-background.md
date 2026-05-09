@@ -7,6 +7,11 @@ When executing long-running nodes on a remote server, the process will be killed
 ```bash
 nohup kedro run --nodes <node_name> > logs/<node_name>_YYYYMMDD.log 2>&1 &
 ```
+or
+
+```bash
+nohup kedro run --pipeline <pipeline_name> > logs/<pipeline_name>_YYYYMMDD.log 2>&1 &
+```
 
 - `nohup` — prevents the process from receiving the hangup signal when the session ends  
 - `> logs/...log` — redirects stdout to a dated log file  
@@ -21,19 +26,12 @@ The shell will print the process ID (PID) on launch — save it if you need to m
 
 **Species detection node:**
 ```bash
-nohup kedro run --nodes species_detection_node \
-  > logs/node_sp_detection_20260509.log 2>&1 &
+nohup kedro run --nodes species_detection_node > logs/node_sp_detection_20260509.log 2>&1 &
 ```
 
 **Full pipeline run:**
 ```bash
 nohup kedro run > logs/pipeline_20260509.log 2>&1 &
-```
-
-**Multiple nodes in sequence:**
-```bash
-nohup kedro run --nodes node_a,node_b,node_c \
-  > logs/pipeline_abc_20260509.log 2>&1 &
 ```
 
 ---
@@ -73,13 +71,3 @@ nohup kedro run --nodes species_detection_node \
 **Subscribe on your phone:** install the ntfy app and subscribe to the same topic, or open `https://ntfy.sh/pamflow-alerts` in a browser.
 
 > **Note:** ntfy topics are public by default. For sensitive project names, either self-host ntfy or use a long random string as the topic name (e.g. `pamflow-j7f3k9`).
-
----
-
-## Recommended log naming convention
-
-```logs/<node_name>_YYYYMMDD.log```
-
-Example: `logs/node_sp_detection_20260509.log`
-
-Consistent date-stamped names make it straightforward to associate logs with specific runs and track processing history over time.
