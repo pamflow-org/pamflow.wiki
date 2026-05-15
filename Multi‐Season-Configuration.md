@@ -56,18 +56,7 @@ another_output:
   filepath: ${globals:output_dir}/another_subfolder/data.parquet
 ```
 
-## 4. Register Globals in settings.py
-
-```python
-# src/<your_project>/settings.py
-CONFIG_LOADER_ARGS = {
-    "config_patterns": {
-        "globals": ["globals*"]
-    }
-}
-```
-
-## 5. Run
+## 4. Run using environment
 
 Single season (uses `conf/base/globals.yml`):
 ```bash
