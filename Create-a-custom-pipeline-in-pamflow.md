@@ -15,7 +15,7 @@ kedro pipeline create [pipeline_name]
 
 * Creates a folder in `src/[your_project]/pipelines/[pipeline_name]`.
 * Generates template files: `nodes.py` (for your logic) and `pipeline.py` (for the structure).
-* Creates a configuration folder in `conf/base/pipelines/[pipeline_name]`.
+* Creates a configuration file in `conf/base/[pipeline_name].yml`.
 
 ---
 
