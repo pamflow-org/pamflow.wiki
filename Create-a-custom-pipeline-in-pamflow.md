@@ -94,5 +94,3 @@ If the run fails, you can use the command we discussed earlier to see exactly ho
 kedro pipeline describe [pipeline_name]
 
 ```
-
-**Would you like me to help you write the specific code for one of your nodes or help you register a dataset in the `catalog.yml` for this new pipeline?**
